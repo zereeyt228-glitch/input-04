@@ -1,0 +1,28 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>restore</title>
+<style>body{font:17px/1.5 monospace;color:#c1c1c1;background:#000;margin:10vh auto;width:min(92%,640px)}pre{font:inherit;white-space:pre-wrap}input,button{font:inherit;color:inherit;background:#000;border:1px solid #808080;border-radius:0;padding:7px}input{text-transform:uppercase;letter-spacing:8px;width:7em}button{cursor:pointer}video{width:100%;max-height:70vh}button:hover{background:#ccc;color:#000}</style>
+<pre id="log">SYSTEM RECOVERY
+USER    UNKNOWN
+STATUS  INCOMPLETE
+
+LSQI
+
+CAESAR
+DAYS    30
+A-Z     ←</pre>
+<form><input aria-label="Код" maxlength="4" required autocomplete="off" spellcheck="false" autofocus> <button>RESTORE</button></form>
+<p role="status"></p><video hidden controls playsinline preload="none" src="input_05.mp4"></video>
+<script>
+const form=document.querySelector('form'),key=document.querySelector('input'),out=document.querySelector('pre'),msg=document.querySelector('p'),film=document.querySelector('video');
+let ru=false;
+key.oninput=()=>{msg.textContent='';new Audio('key.wav').play().catch(()=>{})};
+form.onsubmit=e=>{
+ e.preventDefault();const val=key.value.trim().toUpperCase();
+ const answer=String.fromCharCode(...(ru?[1044,1054,1052,1040]:[72,79,77,69]));
+ if(val!==answer){msg.textContent=ru?'НЕТ КОНТАКТА. ПРОВЕРЬТЕ РАСКЛАДКУ.':'READ ERROR';key.select();return}
+ if(!ru){ru=true;out.textContent='RU   /   восстановите последнее слово\n\nЯ ТЕПЕРЬ ____';key.value='';key.focus();msg.textContent='';return}
+ form.hidden=true;msg.textContent='';out.textContent='Устройство ввода обнаружено.\nТип   клавиатура\nОтсутствующих клавиш   0\n\nВосстановление завершено.';
+ film.load();setTimeout(()=>{out.hidden=true;film.hidden=false;film.play().catch(()=>msg.textContent='▶ 05.avi')},4400)
+};
+film.onplay=()=>msg.textContent='';
+film.onended=()=>{film.hidden=true;out.hidden=false;out.textContent='Предыдущее устройство отключено.\nНовое устройство подключено.\n\nДата следующей записи   ЗАВТРА';setTimeout(()=>msg.textContent='ТЕПЕРЬ ВЫ МОЖЕТЕ УБРАТЬ РУКИ.',10000)};
+</script></html>

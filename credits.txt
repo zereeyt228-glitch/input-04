@@ -1,0 +1,17 @@
+All three files are video-only remuxes. Audio removed. CC BY 3.0 Unported https://creativecommons.org/licenses/by/3.0/ . Credit each source used and identify further changes.
+
+vcr.webm — Videocassette Recorder — Mikael Maffei / Työväenmuseo Werstas / Sounds of Changes
+https://commons.wikimedia.org/wiki/File:Videocassette_Recorder.webm
+https://upload.wikimedia.org/wikipedia/commons/5/56/Videocassette_Recorder.webm
+
+tele.webm — The electric teleprinter Automatik Lo 133 — Konrad Gutkowski / Sounds of Changes
+https://commons.wikimedia.org/wiki/File:The_electric_teleprinter_Automatik_Lo_133.webm
+https://upload.wikimedia.org/wikipedia/commons/8/8b/The_electric_teleprinter_Automatik_Lo_133.webm
+
+ibm.webm — Electrical typewriter by IBM from 1988 — Erik Pålsson / Sounds of Changes
+https://commons.wikimedia.org/wiki/File:Electrical_typewriter_by_IBM_from_1988.webm
+https://upload.wikimedia.org/wikipedia/commons/7/7d/Electrical_typewriter_by_IBM_from_1988.webm
+
+Changes in both recordings: cropped, shortened, re-timed, monochrome conversion, frame repeats, text and signal degradation. Original sound removed.
+Map: Natural Earth, public domain https://www.naturalearthdata.com/
+User references https://eblo.id/8Floq9Q and https://eblo.id/bwcypj8
